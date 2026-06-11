@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listings | GharKhoja</title>
+  <meta name="description" content="Browse ID-verified rental rooms and flats in Jhapa on GharKhoja. No broker fees, live photos, and direct landlord contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="ghar-khoja-favicon.svg">
+  <link rel="stylesheet" href="ghar-khoja.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo nav-link" href="ghar-khoja.html#home" aria-label="GharKhoja home">
+        <span class="logo-mark">G</span>
+        <span>GharKhoja</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <div class="nav-links" aria-label="Page sections">
+          <a class="nav-link" href="ghar-khoja.html#home">Home</a>
+          <a class="nav-link" href="ghar-khoja.html#how-it-works">How it works</a>
+          <a class="nav-link" href="#all-listings">Listings</a>
+          <a class="nav-link" href="#register-property">Landlords</a>
+        </div>
+
+        <div class="nav-actions">
+          <a class="btn btn-primary js-whatsapp" href="#">List Property</a>
+          <a class="btn btn-accent js-whatsapp" href="#">Find Room</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="listings-hero section">
+      <div class="container">
+        <div class="verified-banner">
+          <span>&check;</span>
+          <strong>All listings are ID-verified. Photos taken live. No broker fees.</strong>
+        </div>
+
+        <div class="listings-heading">
+          <p class="eyebrow">Verified rentals in Jhapa</p>
+          <h1>
+            <span class="nepali-text hero-nepali">झापामा प्रमाणित कोठा र फ्ल्याट खोज्नुहोस्</span>
+            <span class="hero-english">Browse verified rental listings with direct landlord contact</span>
+          </h1>
+        </div>
+
+        <form class="filter-bar" aria-label="Filter rental listings">
+          <label>
+            <span>Area</span>
+            <select id="area-filter" data-filter="area">
+              <option value="all">All areas</option>
+              <option value="Birtamode">Birtamode</option>
+              <option value="Damak">Damak</option>
+              <option value="Itahari">Itahari</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Price range</span>
+            <select id="price-filter" data-filter="price">
+              <option value="all">Any price</option>
+              <option value="0-8000">Up to Rs. 8,000</option>
+              <option value="8001-12000">Rs. 8,001 - 12,000</option>
+              <option value="12001-20000">Rs. 12,001 - 20,000</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Room type</span>
+            <select id="type-filter" data-filter="type">
+              <option value="all">All types</option>
+              <option value="1 BHK">1 BHK</option>
+              <option value="2 BHK">2 BHK</option>
+              <option value="Room only">Room only</option>
+            </select>
+          </label>
+        </form>
+      </div>
+    </section>
+
+    <section class="section listing-page-section" id="all-listings">
+      <div class="container">
+        <div class="listing-page-grid">
+          <article class="rental-card" data-area="Birtamode" data-price="8000" data-type="Room only">
+            <div class="rental-photo rental-one"></div>
+            <div class="rental-content">
+              <span class="verified-badge">&check; ID Verified</span>
+              <h2>Birtamode-4, Jhapa</h2>
+              <strong class="rental-price">Rs. 8,000/month</strong>
+              <div class="rental-details">
+                <span>1 bedroom</span>
+                <span>1 bathroom</span>
+                <span>Bike parking</span>
+              </div>
+              <p class="timestamp">Listed today</p>
+              <a class="btn btn-whatsapp js-whatsapp" href="#">Contact Landlord</a>
+            </div>
+          </article>
+
+          <article class="rental-card" data-area="Birtamode" data-price="12000" data-type="1 BHK">
+            <div class="rental-photo rental-two"></div>
+            <div class="rental-content">
+              <span class="verified-badge">&check; ID Verified</span>
+              <h2>Birtamode-2, Jhapa</h2>
+              <strong class="rental-price">Rs. 12,000/month</strong>
+              <div class="rental-details">
+                <span>1 BHK</span>
+                <span>1 bathroom</span>
+                <span>Scooter parking</span>
+              </div>
+              <p class="timestamp">Listed today</p>
+              <a class="btn btn-whatsapp js-whatsapp" href="#">Contact Landlord</a>
+            </div>
+          </article>
+
+          <article class="rental-card" data-area="Damak" data-price="15000" data-type="2 BHK">
+            <div class="rental-photo rental-three"></div>
+            <div class="rental-content">
+              <span class="verified-badge">&check; ID Verified</span>
+              <h2>Damak-6, Jhapa</h2>
+              <strong class="rental-price">Rs. 15,000/month</strong>
+              <div class="rental-details">
+                <span>2 BHK</span>
+                <span>1 bathroom</span>
+                <span>Car parking</span>
+              </div>
+              <p class="timestamp">Listed today</p>
+              <a class="btn btn-whatsapp js-whatsapp" href="#">Contact Landlord</a>
+            </div>
+          </article>
+
+          <article class="rental-card" data-area="Damak" data-price="7000" data-type="Room only">
+            <div class="rental-photo rental-four"></div>
+            <div class="rental-content">
+              <span class="verified-badge">&check; ID Verified</span>
+              <h2>Damak-3, Jhapa</h2>
+              <strong class="rental-price">Rs. 7,000/month</strong>
+              <div class="rental-details">
+                <span>1 bedroom</span>
+                <span>Shared bathroom</span>
+                <span>Bike parking</span>
+              </div>
+              <p class="timestamp">Listed today</p>
+              <a class="btn btn-whatsapp js-whatsapp" href="#">Contact Landlord</a>
+            </div>
+          </article>
+
+          <article class="rental-card" data-area="Itahari" data-price="10000" data-type="1 BHK">
+            <div class="rental-photo rental-five"></div>
+            <div class="rental-content">
+              <span class="verified-badge">&check; ID Verified</span>
+              <h2>Itahari-8, Sunsari</h2>
+              <strong class="rental-price">Rs. 10,000/month</strong>
+              <div class="rental-details">
+                <span>1 BHK</span>
+                <span>1 bathroom</span>
+                <span>Bike parking</span>
+              </div>
+              <p class="timestamp">Listed today</p>
+              <a class="btn btn-whatsapp js-whatsapp" href="#">Contact Landlord</a>
+            </div>
+          </article>
+
+          <article class="rental-card" data-area="Itahari" data-price="18000" data-type="2 BHK">
+            <div class="rental-photo rental-six"></div>
+            <div class="rental-content">
+              <span class="verified-badge">&check; ID Verified</span>
+              <h2>Itahari-5, Sunsari</h2>
+              <strong class="rental-price">Rs. 18,000/month</strong>
+              <div class="rental-details">
+                <span>2 BHK</span>
+                <span>2 bathrooms</span>
+                <span>Car parking</span>
+              </div>
+              <p class="timestamp">Listed today</p>
+              <a class="btn btn-whatsapp js-whatsapp" href="#">Contact Landlord</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <h2>No listings found</h2>
+          <p>Try changing the area, price range, or room type.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section register-section" id="register-property">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Register Your Property</p>
+          <h2>List your property for free — we verify it for you</h2>
+        </div>
+
+        <div class="register-steps">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Submit property details</h3>
+            <p>Share location, rent, room type, and your contact details.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Upload or share live photos</h3>
+            <p>We use fresh photos so tenants can trust what they see.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Get verified and listed</h3>
+            <p>After ID verification, your property can go live on GharKhoja.</p>
+          </article>
+        </div>
+
+        <div class="form-shell">
+          <iframe title="GharKhoja property registration form" src="https://docs.google.com/forms/d/e/1FAIpQLSdAiVeZMVmYdZQ1RkPrMlBEbgbjo0VfKhj5uAsavWLOVIV38w/viewform?usp=publish-editor" loading="lazy">Loading...</iframe>
+        </div>
+
+        <p class="form-note">After submitting, we will contact you within 24 hours to verify your property.</p>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-whatsapp js-whatsapp" href="#" aria-label="Chat with GharKhoja on WhatsApp">
+    <svg aria-hidden="true" viewBox="0 0 32 32" focusable="false">
+      <path d="M16.02 4C9.4 4 4.02 9.32 4.02 15.86c0 2.1.56 4.14 1.62 5.94L4 28l6.38-1.62A12.2 12.2 0 0 0 16.02 27.7C22.64 27.7 28 22.38 28 15.86S22.64 4 16.02 4Zm0 21.64c-1.78 0-3.52-.48-5.04-1.38l-.36-.22-3.78.96.98-3.62-.24-.38a9.94 9.94 0 0 1-1.52-5.14c0-5.4 4.48-9.8 9.96-9.8 5.5 0 9.96 4.4 9.96 9.8s-4.46 9.78-9.96 9.78Zm5.46-7.34c-.3-.14-1.76-.86-2.04-.96-.28-.1-.48-.14-.68.14-.2.3-.78.96-.96 1.16-.18.2-.36.22-.66.08-.3-.14-1.26-.46-2.4-1.46-.88-.78-1.48-1.74-1.66-2.04-.18-.3-.02-.46.14-.6.14-.14.3-.36.46-.54.16-.18.2-.3.3-.5.1-.2.06-.38-.02-.54-.08-.14-.68-1.62-.94-2.22-.24-.58-.5-.5-.68-.5h-.58c-.2 0-.52.08-.8.38-.28.3-1.04 1-1.04 2.44s1.06 2.84 1.2 3.04c.14.2 2.08 3.14 5.04 4.4.7.3 1.26.48 1.68.62.7.22 1.34.2 1.84.12.56-.08 1.76-.7 2-1.38.24-.68.24-1.26.18-1.38-.08-.12-.28-.2-.58-.34Z"/>
+    </svg>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="ghar-khoja.html#home">
+          <span class="logo-mark">G</span>
+          <span>GharKhoja</span>
+        </a>
+        <p>Jhapa ko verified rental platform</p>
+      </div>
+
+      <div class="footer-contact">
+        <strong>Phone</strong>
+        <a href="tel:+9779807977197">+977 9807977197</a>
+      </div>
+
+      <div class="social-links" aria-label="Social links">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="ghar-khoja.js"></script>
+</body>
+</html>
