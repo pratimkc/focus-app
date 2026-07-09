@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beautiful offline personal productivity dashboard with goals, tasks, habits, notes, and a Pomodoro timer.">
+  <title>Momentum Desk | Personal Productivity</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app-shell">
+    <section class="hero glass-panel">
+      <div>
+        <p class="eyebrow">Personal productivity</p>
+        <h1>Good day, pratim.</h1>
+        <p class="hero-copy">Plan the day, protect your focus, and keep small wins visible.</p>
+      </div>
+
+      <div class="hero-actions">
+        <div class="clock-card" aria-live="polite">
+          <span id="current-date">Today</span>
+          <strong id="current-time">00:00:00</strong>
+        </div>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light and dark mode">
+          <span id="theme-icon">☾</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="quote glass-panel" aria-label="Motivational quote">
+      <span class="section-icon">✦</span>
+      <p id="quote-text">Small steps compound into visible momentum.</p>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="card glass-panel progress-card">
+        <div class="card-heading">
+          <span class="section-icon">◉</span>
+          <div>
+            <h2>Today&apos;s Progress</h2>
+            <p>Completed tasks and goals</p>
+          </div>
+        </div>
+        <div class="progress-ring" id="progress-ring">
+          <span id="progress-percent">0%</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <span id="progress-bar"></span>
+        </div>
+        <p class="progress-caption" id="progress-caption">Add a task or goal to begin.</p>
+      </article>
+
+      <article class="card glass-panel">
+        <div class="card-heading">
+          <span class="section-icon">◎</span>
+          <div>
+            <h2>Daily Goals</h2>
+            <p>Add, edit, complete, or remove goals</p>
+          </div>
+        </div>
+        <form class="input-row" id="goal-form">
+          <input id="goal-input" type="text" placeholder="Set a meaningful goal" autocomplete="off">
+          <button class="primary-button" type="submit">Add</button>
+        </form>
+        <ul class="item-list" id="goal-list" aria-label="Daily goals"></ul>
+      </article>
+
+      <article class="card glass-panel">
+        <div class="card-heading">
+          <span class="section-icon">✓</span>
+          <div>
+            <h2>To-Do List</h2>
+            <p>Select a task, then press Delete to remove it</p>
+          </div>
+        </div>
+        <form class="task-form" id="task-form">
+          <input id="task-input" type="text" placeholder="Add a focused task" autocomplete="off">
+          <select id="task-priority" aria-label="Task priority">
+            <option value="high">High</option>
+            <option value="medium" selected>Medium</option>
+            <option value="low">Low</option>
+          </select>
+          <button class="primary-button" type="submit">Add</button>
+        </form>
+        <ul class="item-list" id="task-list" aria-label="To-do list"></ul>
+      </article>
+
+      <article class="card glass-panel">
+        <div class="card-heading">
+          <span class="section-icon">▣</span>
+          <div>
+            <h2>Habit Tracker</h2>
+            <p>Daily checkboxes reset by date</p>
+          </div>
+        </div>
+        <div class="habit-list" id="habit-list" aria-label="Habit tracker"></div>
+      </article>
+
+      <article class="card glass-panel notes-card">
+        <div class="card-heading">
+          <span class="section-icon">✎</span>
+          <div>
+            <h2>Notes</h2>
+            <p>Auto-saved locally while you type</p>
+          </div>
+        </div>
+        <textarea id="notes-input" placeholder="Capture thoughts, ideas, reminders, or tomorrow&apos;s first move."></textarea>
+        <span class="save-state" id="save-state">Saved</span>
+      </article>
+
+      <article class="card glass-panel pomodoro-card">
+        <div class="card-heading">
+          <span class="section-icon">◷</span>
+          <div>
+            <h2>Pomodoro</h2>
+            <p>25 minutes focus, 5 minutes reset</p>
+          </div>
+        </div>
+        <div class="timer-display" id="timer-display">25:00</div>
+        <div class="mode-switch" role="group" aria-label="Pomodoro mode">
+          <button class="mode-button is-active" type="button" data-mode="focus">25 Focus</button>
+          <button class="mode-button" type="button" data-mode="break">5 Break</button>
+        </div>
+        <div class="timer-actions">
+          <button class="primary-button" id="timer-start" type="button">Start</button>
+          <button class="ghost-button" id="timer-pause" type="button">Pause</button>
+          <button class="ghost-button" id="timer-reset" type="button">Reset</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  <script src="app.js"></script>
+</body>
+</html>
